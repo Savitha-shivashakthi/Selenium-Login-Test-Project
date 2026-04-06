@@ -1,16 +1,17 @@
-# Selenium Login Test Automation
+# Selenium Automation Practice Project
 
-## Project Description
-This project automates login functionality using Selenium WebDriver, TestNG, and Java.
+## Description
+This repository contains my Selenium automation practice scripts for different web applications.
 
 ## Tools Used
 - Selenium WebDriver
 - Java
 - TestNG
 
-## Test Scenarios
-1. Login with valid credentials
-2. Login with invalid credentials
+## Scenarios Automated
+- Login functionality
+- Form submission
+- Navigation testing
 
 ## Author
 Savitha S
